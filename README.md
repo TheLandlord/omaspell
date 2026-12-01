@@ -30,6 +30,16 @@ omarchy plugin add https://github.com/TheLandlord/omaspell.git
 omarchy plugin enable ofrancisco.omaspell --section centerBegin --index 0
 ```
 
+To remove it, take it off the bar and delete it:
+
+```bash
+omarchy plugin disable ofrancisco.omaspell
+omarchy plugin remove ofrancisco.omaspell
+```
+
+If you added the keyboard shortcut below, delete its line from
+`~/.config/hypr/bindings.lua` too.
+
 ## Use
 
 Move the pointer onto the bar, left of the clock, and click the **abc** icon
