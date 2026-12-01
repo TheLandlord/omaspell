@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "ofrancisco.omaspell",
+  "name": "Omaspell",
+  "version": "0.7.0",
+  "author": "Omar Francisco",
+  "license": "MIT",
+  "description": "Type a word and read it out over the phone, letter by letter, in a phonetic alphabet.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "Panel.qml" },
+  "barWidget": {
+    "displayName": "Omaspell",
+    "description": "Phonetic alphabets for spelling words over the phone.",
+    "category": "Utilities",
+    "aliases": ["phonetic", "nato", "spelling alphabet"],
+    "allowMultiple": false,
+    "defaultSection": "centerBegin",
+    "defaults": { "favorite": "en", "hideUntilHover": true, "colorUpper": "", "colorLower": "", "colorDigit": "", "colorSymbol": "" },
+    "schema": [
+      { "key": "favorite", "type": "string", "label": "Favorite language the panel opens on (alphabet id, e.g. en or es)", "defaultValue": "en" },
+      { "key": "hideUntilHover", "type": "boolean", "label": "Hide the icon until the pointer is on the bar before the clock", "defaultValue": true },
+      { "key": "colorUpper", "type": "string", "label": "Color of capital letters: #hex or a theme color name; empty follows the theme (accent)", "defaultValue": "" },
+      { "key": "colorLower", "type": "string", "label": "Color of lowercase letters: #hex or a theme color name; empty follows the theme (text)", "defaultValue": "" },
+      { "key": "colorDigit", "type": "string", "label": "Color of numbers: #hex or a theme color name; empty follows the theme (yellow)", "defaultValue": "" },
+      { "key": "colorSymbol", "type": "string", "label": "Color of symbols such as @ . -: #hex or a theme color name; empty uses the color of numbers", "defaultValue": "" }
+    ]
+  }
+}

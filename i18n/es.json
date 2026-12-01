@@ -1,0 +1,17 @@
+{
+  "panel.placeholder": "Escribe una palabra para deletrear…",
+  "favorite.set": "Marcar como favorito",
+  "favorite.current": "Favorito: el panel se abre en este idioma",
+  "footer.brand": "Omaspell v%1 · Desarrollado por Omar Francisco · 2026",
+  "footer.nato": "Las letras siguen el alfabeto fonético de la OTAN.",
+  "footer.keys": "Enter: letra siguiente · Shift+Enter: atrás · Ctrl+L: alfabeto siguiente",
+  "footer.natoIn": "%1: las letras siguen el alfabeto fonético de la OTAN.",
+  "legend.upper.sample": "ABC",
+  "legend.upper": "mayúscula",
+  "legend.lower.sample": "abc",
+  "legend.lower": "minúscula",
+  "legend.digit.sample": "123",
+  "legend.digit": "número",
+  "legend.symbol.sample": "@.-",
+  "legend.symbol": "símbolo"
+}

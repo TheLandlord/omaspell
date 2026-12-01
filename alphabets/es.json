@@ -1,0 +1,24 @@
+{
+  "id": "es",
+  "name": "Español (Latino)",
+  "letters": {
+    "A": "Ana", "B": "Bebé", "C": "Casa", "D": "Dedo", "E": "Elefante", "F": "Fernando",
+    "G": "García", "H": "Hola", "I": "Ignacio", "J": "Julio", "K": "Kilo", "L": "Limón",
+    "M": "Mamá", "N": "Nena", "Ñ": "Ñoño", "O": "Óscar", "P": "Pedro", "Q": "Queso",
+    "R": "Roberto", "S": "Susana", "T": "Tenedor", "U": "Uva", "V": "Vaca", "W": "Washington",
+    "X": "Equis", "Y": "Yema", "Z": "Zeta"
+  },
+  "digits": ["Cero", "Uno", "Dos", "Tres", "Cuatro", "Cinco", "Seis", "Siete", "Ocho", "Nueve"],
+  "symbols": {
+    "@": "Arroba", ".": "Punto", "-": "Guion", "_": "Guion bajo", "/": "Barra", "\\": "Barra invertida",
+    ":": "Dos puntos", ";": "Punto y coma", ",": "Coma", "#": "Almohadilla", "&": "Ampersand", "+": "Más",
+    "=": "Igual", "*": "Asterisco", "%": "Por ciento", "$": "Dólar", "€": "Euro", "£": "Libra",
+    "!": "Cierra exclamación", "¡": "Abre exclamación", "?": "Cierra pregunta", "¿": "Abre pregunta",
+    "'": "Apóstrofo", "’": "Apóstrofo", "\"": "Comillas", "(": "Abre paréntesis", ")": "Cierra paréntesis",
+    "[": "Abre corchete", "]": "Cierra corchete", "{": "Abre llave", "}": "Cierra llave",
+    "<": "Menor que", ">": "Mayor que", "~": "Virgulilla", "|": "Barra vertical", "^": "Circunflejo",
+    "`": "Acento grave"
+  },
+  "capital": "mayúscula",
+  "marks": { "́": "con acento", "̈": "con diéresis", "̀": "con acento grave", "̂": "con circunflejo", "̧": "con cedilla", "̃": "con tilde" }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "en",
+  "name": "English (NATO)",
+  "standard": "nato",
+  "letters": {
+    "A": "Alfa", "B": "Bravo", "C": "Charlie", "D": "Delta", "E": "Echo", "F": "Foxtrot",
+    "G": "Golf", "H": "Hotel", "I": "India", "J": "Juliett", "K": "Kilo", "L": "Lima",
+    "M": "Mike", "N": "November", "O": "Oscar", "P": "Papa", "Q": "Quebec", "R": "Romeo",
+    "S": "Sierra", "T": "Tango", "U": "Uniform", "V": "Victor", "W": "Whiskey", "X": "X-ray",
+    "Y": "Yankee", "Z": "Zulu"
+  },
+  "digits": ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"],
+  "symbols": {
+    "@": "At", ".": "Dot", "-": "Dash", "_": "Underscore", "/": "Slash", "\\": "Backslash",
+    ":": "Colon", ";": "Semicolon", ",": "Comma", "#": "Hash", "&": "Ampersand", "+": "Plus",
+    "=": "Equals", "*": "Asterisk", "%": "Percent", "$": "Dollar", "€": "Euro", "£": "Pound",
+    "!": "Exclamation mark", "?": "Question mark", "'": "Apostrophe", "’": "Apostrophe",
+    "\"": "Quote", "(": "Open paren", ")": "Close paren", "[": "Open bracket", "]": "Close bracket",
+    "{": "Open brace", "}": "Close brace", "<": "Less than", ">": "Greater than",
+    "~": "Tilde", "|": "Pipe", "^": "Caret", "`": "Backtick"
+  },
+  "capital": "capital",
+  "marks": {}
+}

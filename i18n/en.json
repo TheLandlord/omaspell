@@ -1,0 +1,17 @@
+{
+  "panel.placeholder": "Type a word to spell…",
+  "favorite.set": "Make this the favorite",
+  "favorite.current": "Favorite: the panel opens on this language",
+  "footer.brand": "Omaspell v%1 · Developed by Omar Francisco · 2026",
+  "footer.nato": "Letters follow the NATO phonetic alphabet.",
+  "footer.keys": "Enter: next letter · Shift+Enter: back · Ctrl+L: next alphabet",
+  "footer.natoIn": "%1: letters follow the NATO phonetic alphabet.",
+  "legend.upper.sample": "ABC",
+  "legend.upper": "capital",
+  "legend.lower.sample": "abc",
+  "legend.lower": "lowercase",
+  "legend.digit.sample": "123",
+  "legend.digit": "number",
+  "legend.symbol.sample": "@.-",
+  "legend.symbol": "symbol"
+}
