@@ -27,6 +27,7 @@ Built and tested on Omarchy 4.5.0.
 
 ```bash
 omarchy plugin add https://github.com/TheLandlord/omaspell.git
+omarchy-shell shell rescanPlugins
 omarchy plugin enable ofrancisco.omaspell --section centerBegin --index 0
 ```
 

@@ -34,6 +34,5 @@ None is started.
 ## Before sharing the plugin
 
 - [x] Add a screenshot to the README.
-- [ ] Test a clean install with `omarchy plugin add`. It has only been run from a
-      linked working copy, so the README's install steps are untested.
+- [x] Test a clean install with `omarchy plugin add`, from GitHub.
 - [x] Point the README's install address at a public repository.
